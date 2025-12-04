@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Snake Nokia - OOP JavaScript</title>
+  <style>
+    :root{--bg:#0b0b0b;--panel:#0f1720;--snake:#74f061;--food:#ff4d4d;--grid:#0e1a12}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui}
+    body{display:flex;align-items:center;justify-content:center;background:#031018;color:#cbd5e1}
+    .wrap{display:flex;flex-direction:column;gap:12px;align-items:center}
+    canvas{background:var(--bg);image-rendering:pixelated;border-radius:8px}
+    .hud{display:flex;gap:12px;align-items:center;justify-content:space-between;width:600px}
+    .panel{background:var(--panel);padding:10px 14px;border-radius:8px;display:flex;gap:12px;align-items:center}
+    .btn{background:transparent;border:1px solid #23303a;padding:6px 8px;border-radius:6px;color:#cbd5e1;cursor:pointer}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hud">
+    <div class="panel"><strong>Score:</strong> <span id="score">0</span></div>
+    <div class="panel"><strong>High:</strong> <span id="high">0</span></div>
+    <div class="panel"><label>Speed</label><input id="speedRange" type="range" min="3" max="12" value="6"></div>
+    <button id="restart" class="btn">Restart</button>
+  </div>
+  <canvas id="game" width="600" height="600"></canvas>
+</div>
+
+<script src="gameularnokia.js"></script>
+</body>
+</html>
